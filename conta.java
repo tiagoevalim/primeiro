@@ -40,4 +40,7 @@ public class conta {
         saldo -= valor + 5.00;
     }
 
+    public String toString() {
+        return "conta  " + numeroConta + "proprietario  " + proprietario + "saldo  " + String.format("%.2f", saldo);
+    }
 }
